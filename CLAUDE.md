@@ -4,7 +4,7 @@
 - Name: Hillary Pchumba Kitel
 - Role: Programmes & Communications Officer, DLCI (Drylands Learning & Capacity Building Initiative)
 - Positioning: programmes-first (since 2026-08-09) and capability-first (since 2026-11-06, see Site Purpose below). Anchor title: "Programmes & Communications Professional". Supporting line: "Programme Delivery · Strategic Communications · Digital Systems".
-- Sector: NGO / international development / pastoralist land rights & advocacy
+- Sector: NGO / international development. Breadth matters: inclusion of marginalised groups (Voice programme), youth engagement, pastoralist land rights, and policy advocacy. Never introduce Hillary's work as pastoralist rights only.
 - Location: Nairobi, Kenya
 - Domain: kitel.site (hosted on GitHub Pages)
 - Email: pchumbakitel@gmail.com

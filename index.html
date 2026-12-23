@@ -97,7 +97,7 @@
         "name": "What sectors and organisations has Hillary worked in?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Hillary has over four years of experience in the NGO and development sector, focusing on pastoralist land rights, policy advocacy, and community development. He has worked with the Drylands Learning and Capacity Building Initiative (DLCI), Spring Personnel Limited, and Mwalimu National Sacco, spanning programme delivery, development communications, corporate digital marketing, and customer engagement."
+          "text": "Hillary has over four years of experience in the NGO and development sector, spanning the inclusion of marginalised groups, youth engagement, pastoralist land rights, policy advocacy, and community development. He has worked with the Drylands Learning and Capacity Building Initiative (DLCI), Spring Personnel Limited, and Mwalimu National Sacco, with work covering programme delivery, development communications, corporate digital marketing, and customer engagement."
         }
       },
       {
@@ -603,6 +603,18 @@
     .projects-grid .project-card:nth-child(3) { --reveal-delay: 0.2s; }
     .projects-grid .project-card:nth-child(4) { --reveal-delay: 0.3s; }
 
+    /* Lead project: spans both columns, photo beside text */
+    .project-card-wide { grid-column: 1 / -1; }
+    .project-links { display: flex; flex-wrap: wrap; gap: 0.75rem 1.75rem; margin-top: auto; }
+    .project-body .project-credit { font-size: 0.75rem; margin: 1.1rem 0 0; }
+    @media (min-width: 901px) {
+      .project-card-wide { flex-direction: row; }
+      .project-card-wide img { width: 50%; height: auto; min-height: 340px; }
+      .project-card-wide .project-body { padding: 2.5rem; justify-content: center; }
+      .project-card-wide .project-body > p:not(.project-credit) { margin-bottom: 0.6rem; }
+      .project-card-wide .project-links { margin-top: 0; }
+    }
+
     .project-body {
       padding: 1.75rem;
       display: flex;
@@ -1082,7 +1094,7 @@
     <h1 aria-label="Hi, I'm Hillary Kitel">
       <span aria-hidden="true"><span class="typed-prefix"></span><em class="typed-name"></em><span class="typing-cursor" id="typingCursor"></span></span>
     </h1>
-    <p class="hero-subtitle">Four years on pastoralist land rights work in Kenya's drylands: running programme activities, writing the reports and briefs that come out of them, and building the systems that track the results.</p>
+    <p class="hero-subtitle">Four years in Kenya's development sector, working with marginalised groups, young people, and pastoralist communities: running programme activities, telling the story of the work, and building the websites, dashboards, and systems behind it.</p>
     <a href="#capabilities" class="hero-cta">See what I do</a>
   </div>
   <div class="hero-img-wrap">
@@ -1137,7 +1149,7 @@
   </div>
   <div class="about-grid reveal">
     <div class="about-text">
-      <p>I'm a programmes and communications professional working where delivery, storytelling, and technology meet in the development sector. At the Drylands Learning and Capacity Building Initiative, I've led core activities across multi-organisation programmes — including convening the Youth Community of Practice — while driving the communications that carry our work to donors and policymakers.</p>
+      <p>I'm a programmes and communications professional working where delivery, storytelling, and technology meet in the development sector. At the Drylands Learning and Capacity Building Initiative, I've led core activities across multi-organisation programmes — including convening the Youth Community of Practice under Voice, a programme supporting marginalised groups — while driving the communications that carry our work to donors and policymakers.</p>
       <p>I bring an unusually complete toolkit to programme work. Alongside coordinating activities and stakeholder engagement, I've designed a monitoring and evaluation system, grown our digital reach by over 600%, led communications for the Pastoralist Leadership Summit (100,000+ interactions), produced 20 institutional reports, built four websites, and administer the full Microsoft 365 environment for our 20-person organisation. It means I can deliver a programme, communicate its impact, and build the systems that run it — without needing three separate hires.</p>
       <p>I'm deepening this foundation with a Master's in Project Planning and Management, building on my experience to move further into programme leadership. Fluent in English and Swahili, and a member of the Public Relations Society of Kenya.</p>
       <a href="#footer" class="connect-link">Start a Conversation →</a>
@@ -1195,10 +1207,24 @@
   <div class="projects-header reveal">
     <p class="section-label">Work</p>
     <h2 class="section-title">Featured Projects</h2>
-    <p>Selected work, each designed, built, and delivered end to end</p>
+    <p>Selected work across programmes, communications, and digital systems</p>
   </div>
 
   <div class="projects-grid">
+    <div class="project-card project-card-wide reveal">
+      <img src="Images/voice_closeout.jpg" alt="Participants celebrating together outdoors at the Voice programme close-out event in Kenya" />
+      <div class="project-body">
+        <p class="project-role">Programme Delivery · Inclusion</p>
+        <h3>Voice Programme Close-Out</h3>
+        <p>Convened the Youth Community of Practice under Voice, a Hivos-funded programme that supported marginalised groups in Kenya for eight years. The programme closed in May 2024 with a final Linking and Learning event, hosted by DLCI, that brought grantee partners and rights-holder groups together.</p>
+        <div class="project-links">
+          <a href="https://youtu.be/wAQLpInxfD8" target="_blank" rel="noopener noreferrer" class="project-link live">Watch the Documentary ↗</a>
+          <a href="https://drive.google.com/drive/folders/1dGYvRTy0HhY6I8DNS6ftCayX-gTOfn8M" target="_blank" rel="noopener noreferrer" class="project-link live">View Event Photos ↗</a>
+        </div>
+        <p class="project-credit">Photos: DLCI in partnership with Tribeless Youth</p>
+      </div>
+    </div>
+
     <div class="project-card reveal">
       <img src="Images/pls_website.jpg" alt="Pastoralist Leadership Summit Website" />
       <div class="project-body">
@@ -1295,7 +1321,7 @@
             </h3>
             <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2">
               <div class="faq-panel-inner">
-                <p class="faq-answer">Hillary has over four years of experience in the NGO and development sector, focusing on pastoralist land rights, policy advocacy, and community development. He has worked with the Drylands Learning and Capacity Building Initiative (DLCI), Spring Personnel Limited, and Mwalimu National Sacco, spanning programme delivery, development communications, corporate digital marketing, and customer engagement.</p>
+                <p class="faq-answer">Hillary has over four years of experience in the NGO and development sector, spanning the inclusion of marginalised groups, youth engagement, pastoralist land rights, policy advocacy, and community development. He has worked with the Drylands Learning and Capacity Building Initiative (DLCI), Spring Personnel Limited, and Mwalimu National Sacco, with work covering programme delivery, development communications, corporate digital marketing, and customer engagement.</p>
               </div>
             </div>
           </div>
